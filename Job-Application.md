@@ -1,8 +1,3 @@
-****
-
-##	<center>Job Application</center>
-####	<center>Author: ICTer</center>
-####	<center>E-mail: houjp1992@gmail.com</center>
 
 ****
 
